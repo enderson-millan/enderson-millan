@@ -13,7 +13,7 @@
   <a href="https://www.endersonmillan.com/" target="_blank"><img src="https://img.shields.io/badge/-Portfolio-764abe?style=for-the-badge&logo=firefox&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/enderson-millan" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://github.com/enderson-millan" target="_blank"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.youtube.com/@millanendersondev" target="_blank"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+  <a href="https://www.youtube.com/@endersonmillandev" target="_blank"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
   <a href="mailto:millanendersondev@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
@@ -29,7 +29,7 @@ Desenvolvedor Full-Stack com **+10 anos de experiência acumulada em TI** e **+5
 
 📍 **Localização:** Florianópolis, SC, Brasil (GMT-3) — Disponível para **Pleno · Sênior · Lead** — **remoto** (Brasil · LatAm · US) e **híbrido/presencial na Grande Florianópolis**.
 
-**85 repositórios públicos · 2.625 contribuições no último ano** — prova técnica ao lado dos case studies do portfólio.
+**80+ repositórios públicos · 2.625 contribuições no último ano** — prova técnica ao lado dos case studies do portfólio.
 
 ---
 
@@ -38,13 +38,14 @@ Desenvolvedor Full-Stack com **+10 anos de experiência acumulada em TI** e **+5
 | Projeto | Descrição & Arquitetura | Stack Principal | Links |
 | :--- | :--- | :--- | :--- |
 | **Dunamis Eyewear** | E-commerce de óculos com checkout unificado, merge de carrinho pós-login e CMS. | Next.js 15, Node.js 22, Express, PostgreSQL, Prisma, Mercado Pago | [Repo](https://github.com/enderson-millan/DUNAMIS-SHOWCASE) \| [Demo ao Vivo](https://dunamis.endersonmillan.com) |
-| **Elegance Beauty** | SaaS unificado de agendamento em tempo real, e-commerce e cursos online (video assíncrono com BullMQ + Redis). | Next.js 15, Express 5, PostgreSQL 16, Prisma, BullMQ, Better Auth, WebSockets | [Repo](https://github.com/enderson-millan/ELEGANCE-SHOWCASE) \| [Demo ao Vivo](https://elegance-beleza.vercel.app/) |
+| **Talisha Nails** | SaaS unificado de beleza: agendamento em tempo real, e-commerce, cursos online (vídeo assíncrono com BullMQ + Redis), blog e newsletter. | Next.js 15.4, React 19, Node.js 22, Express 5.1, PostgreSQL 17, Prisma 6, BullMQ, Redis 7, Better Auth, Socket.IO, Tailwind CSS v4 | [Repo](https://github.com/enderson-millan/TALISHA-SHOWCASE) \| [Demo ao Vivo](https://talishanails.com) |
+| **Barbergestão** | SaaS multi-tenant para barbearias: subdomínios por tenant, isolamento por `tenant_id`, agenda multi-barbeiro e tempo real (fase final de desenvolvimento). | Next.js 16, React 19, Node.js 22, Express 5.1, PostgreSQL 17, Drizzle ORM, Socket.IO, Better Auth, Tailwind CSS v4 | [Repo](https://github.com/enderson-millan/BARBERGESTAO-SHOWCASE) |
 | **BookingMenu** | Reserva corporativa de almoço + check-in em totem Kiosk (leitor de código de barras USB HID); em produção na Cravil. | Next.js 15, Express 5, Prisma, PostgreSQL 17, TanStack Table, Docker | [Repo](https://github.com/enderson-millan/BOOKINGMENU-SHOWCASE) \| [Demo ao Vivo](https://menu-cravil.vercel.app/) |
 | **BizSocial** | Rede social corporativa (ESN) em tempo real: chat 1-on-1 e grupos, feed com editor rico, comunicados com confirmação de leitura; em produção na Cravil (+50 filiais). | Next.js 16, React 19, Express 5, Socket.IO, PostgreSQL 17, Cloudflare R2, Redis | [Repo](https://github.com/enderson-millan/BIZSOCIAL-SHOWCASE) \| [Demo ao Vivo](https://www.endersonmillan.com/) |
 | **Doutor Agenda** | Gestão de clínicas: agendamento online, pacientes e profissionais, prontuário e dashboards. | Next.js, TypeScript, Node.js, PostgreSQL, Prisma, Docker | [Repo](https://github.com/enderson-millan/DOUTOR-AGENDA) \| [Demo ao Vivo](https://doctor.endersonmillan.com/) |
 | **Barbershop App** | Gestão de barbearias: agendamento online, perfis de profissionais e gestão de serviços. | Next.js, TypeScript, PostgreSQL, Prisma, Docker | [Repo](https://github.com/enderson-millan/BARBERSHOP-APP) \| [Demo ao Vivo](https://barbershop.endersonmillan.com/) |
 
-> Os 6 repositórios fixados do perfil são exatamente estes 6 projetos. Case studies completos (9 projetos) em https://www.endersonmillan.com/
+> Repositórios fixados do perfil: estes case studies. Estudos completos em https://www.endersonmillan.com/
 
 ---
 
